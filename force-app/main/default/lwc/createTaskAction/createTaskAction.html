@@ -1,0 +1,9 @@
+<template>
+    <lightning-quick-action-panel header="Task Manager">
+    <c-create-task lwc:ref="createToDo" target-parent={isAction} oncloseaction={closeAction}></c-create-task>
+    <div slot="footer">
+        <button class="slds-button slds-button_neutral" onclick={closeAction}>Cancel</button>
+        <button class="slds-button slds-button_neutral" onclick={handleClick}>Save</button>
+    </div>
+    </lightning-quick-action-panel>
+</template>
